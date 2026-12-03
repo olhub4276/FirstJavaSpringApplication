@@ -1,0 +1,12 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Getting Started: Serving Web Content</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+</head>
+<body>
+    <p th:text="'Hello ' + ${name} + '!'"/>
+    <p>Some random text for the website page</p>
+    <image th:src="@{/images/randomcat.jpg}" th:width="600" th:height="600"/>
+</body>
+</html>
