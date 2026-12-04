@@ -61,7 +61,7 @@ http://localhost:8080/greeting?name=Alex
 
 The page then displays `Hello Alex!`.
 
-![Random cat](docs/images/pic1.png)
+![Greeting](docs/images/img.png)
 
 ## Project Structure
 
